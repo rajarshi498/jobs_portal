@@ -1,0 +1,19 @@
+{
+  "name": "job_portel",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.13",
+    "quill": "^2.0.3",
+    "react-router-dom": "^7.9.1",
+    "react-toastify": "^11.0.5",
+    "tailwindcss": "^4.1.13"
+  }
+}
